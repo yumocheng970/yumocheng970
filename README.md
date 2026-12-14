@@ -5,7 +5,11 @@ I'm an MS Computer Science student at **Northeastern University (Khoury College)
 🔭 Looking for a **Spring/Summer 2027 software engineering co-op or internship**, open to any location.<br>
 🌐 **[yumocheng.vercel.app](https://yumocheng.vercel.app)** — my portfolio, with a live AI chat you can ask about my work.
 
-**[Portfolio](https://yumocheng.vercel.app)** · **[LinkedIn](https://linkedin.com/in/kalcheng970)** · **[Email](mailto:yumocheng970@gmail.com)**
+**[Portfolio](https://yumocheng.vercel.app)** · **[Resume](https://yumocheng.vercel.app/resume/fullstack)** · **[LinkedIn](https://linkedin.com/in/kalcheng970)** · **[Email](mailto:yumocheng970@gmail.com)**
+
+
+📄 Resume by role: [Full-Stack](https://yumocheng.vercel.app/resume/fullstack) · [Backend](https://yumocheng.vercel.app/resume/backend) · [Backend (Java)](https://yumocheng.vercel.app/resume/backend-java) · [Systems / C++](https://yumocheng.vercel.app/resume/systems-cpp) · [Frontend](https://yumocheng.vercel.app/resume/frontend) · [Data Engineer](https://yumocheng.vercel.app/resume/data)
+
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Vue](https://img.shields.io/badge/Vue_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
